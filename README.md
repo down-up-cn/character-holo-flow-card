@@ -2,6 +2,8 @@
 
 **人物周边典藏流麻闪光卡 / character holo-flow card**
 
+**English** · [简体中文](README.zh-CN.md)
+
 A DSH skill for building a self-contained 3D collector card: one character cutout,
 one background, a gold rim, and two groups of holo-flow particles with depth,
 parallax and material finishes.
