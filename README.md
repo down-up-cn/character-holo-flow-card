@@ -40,7 +40,7 @@ python -m pip install -r requirements.txt
 Clone the repository so the folder name is the skill name:
 
 ```powershell
-git clone <your-repo-url> .dsh/skills/character-holo-flow-card
+git clone https://github.com/down-up-cn/character-holo-flow-card.git .dsh/skills/character-holo-flow-card
 ```
 
 The skill frontmatter is in `SKILL.md`; the folder name and `name` field must both
@@ -118,9 +118,10 @@ python scripts\extract_scenery.py --project <project> --image <file> --group a -
 
 - **No character artwork, fandom assets, fonts or seals are bundled.**
   Generated card assets belong to the user's project.
-- The viewer/Blender base under `vendor/ruic/` is MIT; see
-  `vendor/ruic/LICENSE` and `vendor/ruic/NOTICE.md`.
-- The skill's own code is MIT; see `LICENSE`.
+- The viewer/Blender base under `vendor/ruic/` is MIT-licensed work by
+  **HRuiCcc**; its original notice is retained at `vendor/ruic/LICENSE`
+  (`Copyright (c) 2026 HRuiCcc`) and described in `NOTICE.md`.
+- The skill's own code is MIT, `Copyright (c) 2026 down-up-cn`; see `LICENSE`.
 
 Read first:
 
