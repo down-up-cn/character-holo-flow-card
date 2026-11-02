@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Generated card projects and verification output
+03_build/
+04_web/
+05_out/
+01_input/character-cutout*.png
+01_input/rough-mask.png
+*.blend1
+.blender-config/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

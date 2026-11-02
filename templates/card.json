@@ -1,0 +1,74 @@
+{
+  "workflow": {
+    "autonomy": "ask"
+  },
+  "brand": "典藏",
+  "inputs": {
+    "character": "01_input/character.png",
+    "reference": "01_input/reference.jpg"
+  },
+  "character": {
+    "name": "角色名",
+    "title": "作品或系列名",
+    "subtitle": "一句文案"
+  },
+  "seal": {
+    "mode": "auto",
+    "text": null,
+    "image": null
+  },
+  "theme": "auto",
+  "background": {
+    "mode": "focus",
+    "innerDark": 0.52,
+    "outerLift": 0.10,
+    "vignette": 0.38
+  },
+  "gold": {
+    "color": "#d8b45f",
+    "width": 2,
+    "glow": 0.55,
+    "speed": 1.0
+  },
+  "particles": {
+    "source": "auto",
+    "allowReferenceScenery": true,
+    "groups": {
+      "a": {
+        "label": "流麻 A",
+        "count": 40,
+        "edge": "gold"
+      },
+      "b": {
+        "label": "流麻 B",
+        "count": 48,
+        "edge": "silver"
+      }
+    },
+    "geometric": {
+      "shapes": [
+        "diamond",
+        "ring",
+        "bar"
+      ],
+      "palette": "sample",
+      "edge": "gold"
+    },
+    "density": 0.8,
+    "fall": 1.0
+  },
+  "ui": {
+    "motionToggle": true,
+    "depthPanel": true,
+    "flowPanel": true,
+    "reset": true,
+    "frontDownload": true,
+    "screenshot": true,
+    "back": true
+  },
+  "output": {
+    "singleFile": true,
+    "frontPng": true,
+    "zip": false
+  }
+}

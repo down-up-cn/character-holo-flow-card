@@ -1,0 +1,32 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Python syntax
+        run: python -m compileall -q scripts
+      - name: Node syntax
+        run: node --check scripts/verify_ui.mjs
+      - name: Skill frontmatter name
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          text = Path("SKILL.md").read_text(encoding="utf-8")
+          m = re.search(r"^name:\s*(\S+)\s*$", text, re.M)
+          assert m and m.group(1) == "character-holo-flow-card", "bad skill name"
+          assert "人物周边典藏流麻闪光卡" in text
+          print("frontmatter ok")
+          PY
