@@ -1,11 +1,18 @@
 # character-holo-flow-card
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **人物周边典藏流麻闪光卡 / character holo-flow card**
 
 **简体中文** · [English](README.en.md) · [繁體中文](README.zh-TW.md)
 
 一个 DSH skill，用来制作自包含的 3D 典藏卡：一张人物立绘素材、一张背景、一圈金边，
 再加两组带景深、视差和材质质感的流麻粒子。
+
+![示例卡片：青竹小轩 · 韩立 · 典藏版](docs/preview.gif)
+
+> 示例卡片「青竹小轩 · 韩立 · 典藏版」由本 skill 制作；立绘为作者同人习作，
+> 仅用于展示效果，详见 [`NOTICE.md`](NOTICE.md)。
 
 > v0.3 —— 抠图、素材准备、浏览器 viewer、打包流程均已实现。
 > v0.2 → v0.3 的功能差异见 [`CHANGELOG.md`](CHANGELOG.md)。
@@ -21,6 +28,18 @@
 - 7 种材质：珠光 / 银箔 / 烫金 / 原画 + 竹青 / 墨玉 / 紫霞
 - 静态/动态切换、正面下载、全分辨率截图
 - 一个自包含 HTML 文件，可离线直接打开
+
+## 示例
+
+用本 skill 制作的示例卡片「青竹小轩 · 韩立 · 典藏版」：
+
+**页面效果**（景深/流麻面板、材质工坊、正反面切换）：
+
+![页面效果](docs/preview.png)
+
+**3D 渲染图**：
+
+![3D 渲染](docs/hero-render.jpg)
 
 ## 环境依赖
 
@@ -93,6 +112,7 @@ character-holo-flow-card/
 ├─ LICENSE
 ├─ NOTICE.md
 ├─ templates/card.json      # 通用项目配置
+├─ docs/                    # README 示例图（同人习作，仅作展示）
 ├─ references/              # 工作流、设计规则、排错
 ├─ scripts/                 # 抠图、取景、素材、viewer、验收
 └─ vendor/ruic/             # MIT 许可的 viewer/Blender 基础代码
@@ -117,8 +137,12 @@ python scripts\extract_scenery.py --project <project> --image <file> --group a -
 
 ## 素材与许可
 
-- **仓库不附带任何角色原图、同人素材、字体或印章。**
+- **skill 本身不附带任何角色原图、同人素材、字体或印章。**
   生成的卡片素材属于用户自己的项目。
+- `docs/` 下的示例图（`preview.gif`、`preview.png`、`hero-render.jpg`）
+  是**作者的同人习作**，仅用于展示本 skill 的产出效果，
+  不属于 skill 的可复用素材；其中角色与作品的版权归原作者及权利方所有。
+  详见 [`NOTICE.md`](NOTICE.md)。
 - `vendor/ruic/` 下的 viewer/Blender 基础代码是 **HRuiCcc** 的 MIT 许可作品；
   原始声明保留在 `vendor/ruic/LICENSE`（`Copyright (c) 2026 HRuiCcc`），
   并在 `NOTICE.md` 中说明。

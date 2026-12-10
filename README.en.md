@@ -1,5 +1,7 @@
 # character-holo-flow-card
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **人物周边典藏流麻闪光卡 / character holo-flow card**
 
 **English** · [简体中文](README.md) · [繁體中文](README.zh-TW.md)
@@ -7,6 +9,12 @@
 A DSH skill for building a self-contained 3D collector card: one character cutout,
 one background, a gold rim, and two groups of holo-flow particles with depth,
 parallax and material finishes.
+
+![Sample card: Qingzhu Xiaoxuan · Han Li · Collector's Edition](docs/preview.gif)
+
+> The sample card "Qingzhu Xiaoxuan · Han Li · Collector's Edition" was made with
+> this skill; its artwork is the author's fan work, shown for demonstration only.
+> See [`NOTICE.md`](NOTICE.md).
 
 > v0.3 — the cutout, preparation, viewer and packaging pipeline is implemented.
 > See [`CHANGELOG.md`](CHANGELOG.md) for the v0.2 → v0.3 feature diff.
@@ -22,6 +30,18 @@ parallax and material finishes.
 - 7 material swatches: 珠光 / 银箔 / 烫金 / 原画 + 竹青 / 墨玉 / 紫霞
 - static/dynamic toggle, front download, full-resolution screenshot
 - one self-contained HTML file that can be opened offline
+
+## Sample
+
+The sample card "Qingzhu Xiaoxuan · Han Li · Collector's Edition" made with this skill:
+
+**Page** (depth/flow panels, finish workshop, front/back toggle):
+
+![Page](docs/preview.png)
+
+**3D render**:
+
+![3D render](docs/hero-render.jpg)
 
 ## Requirements
 
@@ -96,6 +116,7 @@ character-holo-flow-card/
 ├─ LICENSE
 ├─ NOTICE.md
 ├─ templates/card.json      # generic project config
+├─ docs/                    # README sample images (author's fan work, demo only)
 ├─ references/              # workflow, design rules, troubleshooting
 ├─ scripts/                 # cutout, scenery, assets, viewer, verification
 └─ vendor/ruic/             # MIT-licensed viewer/Blender base
@@ -120,8 +141,12 @@ python scripts\extract_scenery.py --project <project> --image <file> --group a -
 
 ## Artwork and licensing
 
-- **No character artwork, fandom assets, fonts or seals are bundled.**
+- **The skill itself bundles no character artwork, fandom assets, fonts or seals.**
   Generated card assets belong to the user's project.
+- The sample images under `docs/` (`preview.gif`, `preview.png`, `hero-render.jpg`)
+  are the **author's own fan work**, included only to demonstrate what this skill
+  produces. They are not reusable skill assets, and the characters and source
+  works remain the property of their respective rights holders. See `NOTICE.md`.
 - The viewer/Blender base under `vendor/ruic/` is MIT-licensed work by
   **HRuiCcc**; its original notice is retained at `vendor/ruic/LICENSE`
   (`Copyright (c) 2026 HRuiCcc`) and described in `NOTICE.md`.
